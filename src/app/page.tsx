@@ -1,8 +1,4 @@
-import Link from "next/link";
 import Hero from "@/components/Hero";
-import ContactForm from "@/components/ContactForm";
-import ProjectsSlider from "@/components/ProjectsSlider";
-import Reveal from "@/components/Reveal";
 import Stats from "@/components/Stats";
 import Services from "@/components/Services";
 import Projects from "@/components/Projects";
@@ -26,19 +22,3 @@ export default async function Home() {
     </main>
   );
 }
-
-// export default function Home() {
-//   return (
-//     <main
-//       style={{
-//         height: "100vh",
-//         display: "flex",
-//         justifyContent: "center",
-//         alignItems: "center",
-//         fontSize: "40px",
-//       }}
-//     >
-//       WEBSITE WORKING
-//     </main>
-//   )
-// }
